@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Hsapiens.UCSC.hg18.knownGene_3.2.2.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Hsapiens.UCSC.hg18.knownGene",
+  "source_ver": "src/contrib/TxDb.Hsapiens.UCSC.hg18.knownGene_3.2.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Hsapiens.UCSC.hg18.knownGene_3.2.2.tar.gz",
+  "version": "3.2.2"
+}
